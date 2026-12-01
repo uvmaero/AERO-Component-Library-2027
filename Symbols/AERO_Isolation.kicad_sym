@@ -1272,7 +1272,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "Q"
-			(at 7.62 8.89 0)
+			(at 5.08 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1283,7 +1283,7 @@
 			)
 		)
 		(property "Value" "VOM1271T"
-			(at 7.62 6.35 0)
+			(at 5.08 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1363,7 +1363,7 @@
 		(symbol "VOM1271T_0_1"
 			(polyline
 				(pts
-					(xy 7.62 2.54) (xy 10.16 2.54)
+					(xy 5.08 0) (xy 7.62 0)
 				)
 				(stroke
 					(width 0.127)
@@ -1375,7 +1375,7 @@
 			)
 			(polyline
 				(pts
-					(xy 7.62 -5.08) (xy 10.16 -5.08)
+					(xy 5.08 -7.62) (xy 7.62 -7.62)
 				)
 				(stroke
 					(width 0.127)
@@ -1387,7 +1387,7 @@
 			)
 			(polyline
 				(pts
-					(xy 10.16 2.54) (xy 15.24 2.54)
+					(xy 6.858 -3.048) (xy 7.62 -4.572)
 				)
 				(stroke
 					(width 0.127)
@@ -1399,7 +1399,7 @@
 			)
 			(polyline
 				(pts
-					(xy 10.16 -5.08) (xy 15.24 -5.08)
+					(xy 6.858 -4.572) (xy 8.382 -4.572)
 				)
 				(stroke
 					(width 0.127)
@@ -1411,7 +1411,7 @@
 			)
 			(polyline
 				(pts
-					(xy 14.478 -0.508) (xy 15.24 -2.032)
+					(xy 7.62 -3.048) (xy 7.62 0)
 				)
 				(stroke
 					(width 0.127)
@@ -1423,7 +1423,7 @@
 			)
 			(polyline
 				(pts
-					(xy 14.478 -2.032) (xy 16.002 -2.032)
+					(xy 7.62 -4.572) (xy 7.62 -7.62)
 				)
 				(stroke
 					(width 0.127)
@@ -1435,7 +1435,7 @@
 			)
 			(polyline
 				(pts
-					(xy 15.24 -0.508) (xy 15.24 2.54)
+					(xy 7.62 -4.572) (xy 8.382 -3.048)
 				)
 				(stroke
 					(width 0.127)
@@ -1447,7 +1447,7 @@
 			)
 			(polyline
 				(pts
-					(xy 15.24 -2.032) (xy 15.24 -5.08)
+					(xy 8.382 -3.048) (xy 6.858 -3.048)
 				)
 				(stroke
 					(width 0.127)
@@ -1459,7 +1459,7 @@
 			)
 			(polyline
 				(pts
-					(xy 15.24 -2.032) (xy 16.002 -0.508)
+					(xy 9.906 -3.556) (xy 10.922 -3.556)
 				)
 				(stroke
 					(width 0.127)
@@ -1471,7 +1471,7 @@
 			)
 			(polyline
 				(pts
-					(xy 16.002 -0.508) (xy 14.478 -0.508)
+					(xy 9.906 -4.318) (xy 10.922 -4.318)
 				)
 				(stroke
 					(width 0.127)
@@ -1483,7 +1483,7 @@
 			)
 			(polyline
 				(pts
-					(xy 17.526 -1.016) (xy 18.542 -1.016)
+					(xy 10.922 -3.556) (xy 10.668 -3.302)
 				)
 				(stroke
 					(width 0.127)
@@ -1495,7 +1495,7 @@
 			)
 			(polyline
 				(pts
-					(xy 17.526 -1.778) (xy 18.542 -1.778)
+					(xy 10.922 -3.556) (xy 10.668 -3.81)
 				)
 				(stroke
 					(width 0.127)
@@ -1507,7 +1507,7 @@
 			)
 			(polyline
 				(pts
-					(xy 18.542 -1.016) (xy 18.288 -0.762)
+					(xy 10.922 -4.318) (xy 10.668 -4.064)
 				)
 				(stroke
 					(width 0.127)
@@ -1519,7 +1519,7 @@
 			)
 			(polyline
 				(pts
-					(xy 18.542 -1.016) (xy 18.288 -1.27)
+					(xy 10.922 -4.318) (xy 10.668 -4.572)
 				)
 				(stroke
 					(width 0.127)
@@ -1531,7 +1531,7 @@
 			)
 			(polyline
 				(pts
-					(xy 18.542 -1.778) (xy 18.288 -1.524)
+					(xy 11.938 -0.508) (xy 12.7 -2.032)
 				)
 				(stroke
 					(width 0.127)
@@ -1543,7 +1543,7 @@
 			)
 			(polyline
 				(pts
-					(xy 18.542 -1.778) (xy 18.288 -2.032)
+					(xy 11.938 -2.032) (xy 13.462 -2.032)
 				)
 				(stroke
 					(width 0.127)
@@ -1555,7 +1555,7 @@
 			)
 			(polyline
 				(pts
-					(xy 19.558 2.032) (xy 20.32 0.508)
+					(xy 11.938 -3.048) (xy 12.7 -4.572)
 				)
 				(stroke
 					(width 0.127)
@@ -1567,7 +1567,7 @@
 			)
 			(polyline
 				(pts
-					(xy 19.558 0.508) (xy 21.082 0.508)
+					(xy 11.938 -4.572) (xy 13.462 -4.572)
 				)
 				(stroke
 					(width 0.127)
@@ -1579,7 +1579,7 @@
 			)
 			(polyline
 				(pts
-					(xy 19.558 -0.508) (xy 20.32 -2.032)
+					(xy 11.938 -5.588) (xy 12.7 -7.112)
 				)
 				(stroke
 					(width 0.127)
@@ -1591,7 +1591,7 @@
 			)
 			(polyline
 				(pts
-					(xy 19.558 -2.032) (xy 21.082 -2.032)
+					(xy 11.938 -7.112) (xy 13.462 -7.112)
 				)
 				(stroke
 					(width 0.127)
@@ -1603,7 +1603,7 @@
 			)
 			(polyline
 				(pts
-					(xy 19.558 -3.048) (xy 20.32 -4.572)
+					(xy 12.7 -0.508) (xy 12.7 0)
 				)
 				(stroke
 					(width 0.127)
@@ -1615,7 +1615,7 @@
 			)
 			(polyline
 				(pts
-					(xy 19.558 -4.572) (xy 21.082 -4.572)
+					(xy 12.7 -2.032) (xy 13.462 -0.508)
 				)
 				(stroke
 					(width 0.127)
@@ -1627,7 +1627,7 @@
 			)
 			(polyline
 				(pts
-					(xy 20.32 2.032) (xy 20.32 2.54)
+					(xy 12.7 -3.048) (xy 12.7 -2.032)
 				)
 				(stroke
 					(width 0.127)
@@ -1639,7 +1639,7 @@
 			)
 			(polyline
 				(pts
-					(xy 20.32 0.508) (xy 21.082 2.032)
+					(xy 12.7 -4.572) (xy 12.7 -5.588)
 				)
 				(stroke
 					(width 0.127)
@@ -1651,7 +1651,7 @@
 			)
 			(polyline
 				(pts
-					(xy 20.32 -0.508) (xy 20.32 0.508)
+					(xy 12.7 -4.572) (xy 13.462 -3.048)
 				)
 				(stroke
 					(width 0.127)
@@ -1663,7 +1663,7 @@
 			)
 			(polyline
 				(pts
-					(xy 20.32 -2.032) (xy 20.32 -3.048)
+					(xy 12.7 -7.112) (xy 12.7 -7.62)
 				)
 				(stroke
 					(width 0.127)
@@ -1675,7 +1675,7 @@
 			)
 			(polyline
 				(pts
-					(xy 20.32 -2.032) (xy 21.082 -0.508)
+					(xy 12.7 -7.112) (xy 13.462 -5.588)
 				)
 				(stroke
 					(width 0.127)
@@ -1687,7 +1687,7 @@
 			)
 			(polyline
 				(pts
-					(xy 20.32 -4.572) (xy 20.32 -5.08)
+					(xy 12.7 -7.62) (xy 22.86 -7.62)
 				)
 				(stroke
 					(width 0.127)
@@ -1699,7 +1699,7 @@
 			)
 			(polyline
 				(pts
-					(xy 20.32 -4.572) (xy 21.082 -3.048)
+					(xy 13.462 -0.508) (xy 11.938 -0.508)
 				)
 				(stroke
 					(width 0.127)
@@ -1711,7 +1711,7 @@
 			)
 			(polyline
 				(pts
-					(xy 20.32 -5.08) (xy 30.48 -5.08)
+					(xy 13.462 -3.048) (xy 11.938 -3.048)
 				)
 				(stroke
 					(width 0.127)
@@ -1723,7 +1723,7 @@
 			)
 			(polyline
 				(pts
-					(xy 21.082 2.032) (xy 19.558 2.032)
+					(xy 13.462 -5.588) (xy 11.938 -5.588)
 				)
 				(stroke
 					(width 0.127)
@@ -1735,7 +1735,7 @@
 			)
 			(polyline
 				(pts
-					(xy 21.082 -0.508) (xy 19.558 -0.508)
+					(xy 15.24 -1.27) (xy 20.32 -1.27)
 				)
 				(stroke
 					(width 0.127)
@@ -1747,7 +1747,7 @@
 			)
 			(polyline
 				(pts
-					(xy 21.082 -3.048) (xy 19.558 -3.048)
+					(xy 15.24 -6.35) (xy 15.24 -1.27)
 				)
 				(stroke
 					(width 0.127)
@@ -1759,7 +1759,7 @@
 			)
 			(polyline
 				(pts
-					(xy 22.86 1.27) (xy 27.94 1.27)
+					(xy 17.78 0) (xy 17.78 -1.27)
 				)
 				(stroke
 					(width 0.127)
@@ -1771,7 +1771,7 @@
 			)
 			(polyline
 				(pts
-					(xy 22.86 -3.81) (xy 22.86 1.27)
+					(xy 17.78 -6.35) (xy 17.78 -7.62)
 				)
 				(stroke
 					(width 0.127)
@@ -1783,7 +1783,7 @@
 			)
 			(polyline
 				(pts
-					(xy 25.4 2.54) (xy 25.4 1.27)
+					(xy 20.32 -1.27) (xy 20.32 -6.35)
 				)
 				(stroke
 					(width 0.127)
@@ -1795,7 +1795,7 @@
 			)
 			(polyline
 				(pts
-					(xy 25.4 -3.81) (xy 25.4 -5.08)
+					(xy 20.32 -6.35) (xy 15.24 -6.35)
 				)
 				(stroke
 					(width 0.127)
@@ -1807,55 +1807,7 @@
 			)
 			(polyline
 				(pts
-					(xy 27.94 1.27) (xy 27.94 -3.81)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 27.94 -3.81) (xy 22.86 -3.81)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 30.48 2.54) (xy 20.32 2.54)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 30.48 -5.08) (xy 33.02 -5.08)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 33.02 2.54) (xy 30.48 2.54)
+					(xy 22.86 0) (xy 12.7 0)
 				)
 				(stroke
 					(width 0.127)
@@ -1868,8 +1820,8 @@
 		)
 		(symbol "VOM1271T_1_1"
 			(rectangle
-				(start 7.62 5.08)
-				(end 33.02 -7.62)
+				(start 5.08 2.54)
+				(end 22.86 -10.16)
 				(stroke
 					(width 0)
 					(type default)
@@ -1878,8 +1830,8 @@
 					(type none)
 				)
 			)
-			(pin unspecified line
-				(at 2.54 2.54 0)
+			(pin input line
+				(at 0 0 0)
 				(length 5.08)
 				(name "A"
 					(effects
@@ -1896,8 +1848,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 2.54 -5.08 0)
+			(pin output line
+				(at 0 -7.62 0)
 				(length 5.08)
 				(name "K"
 					(effects
@@ -1914,8 +1866,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 38.1 -5.08 180)
+			(pin passive line
+				(at 27.94 -7.62 180)
 				(length 5.08)
 				(name "S"
 					(effects
@@ -1932,8 +1884,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 38.1 2.54 180)
+			(pin output line
+				(at 27.94 0 180)
 				(length 5.08)
 				(name "G"
 					(effects
