@@ -1351,17 +1351,6 @@
 			)
 		)
 		(symbol "PLB171PTR_0_1"
-			(rectangle
-				(start 5.08 3.81)
-				(end 40.64 -16.51)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy 5.08 -2.54) (xy 12.7 -2.54)
@@ -1880,6 +1869,17 @@
 			)
 		)
 		(symbol "PLB171PTR_1_1"
+			(rectangle
+				(start 5.08 3.81)
+				(end 40.64 -16.51)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(pin no_connect line
 				(at 0 0 0)
 				(length 5.08)

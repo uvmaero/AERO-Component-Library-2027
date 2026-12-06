@@ -1305,7 +1305,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "PLB171P"
+		(property "Datasheet" "PLB171PTR"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1328,7 +1328,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "PLB171P"
+		(property "ki_keywords" "PLB171P form b normally closed NC solid state relay SSR"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
