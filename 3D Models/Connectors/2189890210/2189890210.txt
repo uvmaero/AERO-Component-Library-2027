@@ -1,0 +1,10 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"90-16042024-022971";"";
+"REFERENCE";"2189890210";"";
+"TraceParts.PartTitle";"Micro-Fit+";"";
+"TraceParts.InstanceId";"90-16042024-0229712N3XX9WWY2MK673V115V3T3RA";"";
+"SUPPLIER";"Molex";"";
+"DESIGN";"Micro-Fit+ Right-Angle Header, Surface Mount, 3.00mm Pitch, Single Row, 2 Circuits, 1.50Âµm Matte Tin (Sn) Plating, Glow-Wire Capable, Press Clip, Black, Tape and Reel";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"TraceParts.PartVersion";"1.0.3";"";
