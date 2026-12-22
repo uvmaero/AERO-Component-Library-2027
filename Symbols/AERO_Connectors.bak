@@ -7055,7 +7055,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "AERO_Connectors:2242460220"
 			(at 0 10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
