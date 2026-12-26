@@ -932,7 +932,7 @@
 				)
 			)
 		)
-		(property "Value" "STPS3H100U"
+		(property "Value" "STPS3H100UF"
 			(at 0 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -975,7 +975,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "diode Schottky"
+		(property "ki_keywords" "diode Schottky SMBFlat 100V 3A"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
