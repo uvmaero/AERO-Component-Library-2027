@@ -943,7 +943,7 @@
 			)
 		)
 		(property "Footprint" "AERO_Diodes:STPS3H100UF"
-			(at 0 0 0)
+			(at 0 -12.192 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)

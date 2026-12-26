@@ -909,7 +909,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "STPS3H100U"
+	(symbol "STPS3H100UF"
 		(pin_numbers
 			(hide yes)
 		)
@@ -942,7 +942,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "AERO_Diodes:STPS3H100UF"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -997,7 +997,7 @@
 				)
 			)
 		)
-		(symbol "STPS3H100U_0_1"
+		(symbol "STPS3H100UF_0_1"
 			(polyline
 				(pts
 					(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
@@ -1035,7 +1035,7 @@
 				)
 			)
 		)
-		(symbol "STPS3H100U_1_1"
+		(symbol "STPS3H100UF_1_1"
 			(pin passive line
 				(at -3.81 0 0)
 				(length 2.54)
